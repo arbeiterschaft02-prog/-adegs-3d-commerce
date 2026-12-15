@@ -4,6 +4,7 @@
 
 - [Стратегия и кейсы](knowledge/andrew-wish.md)
 - [Fab: кейс и пайплайн одежды](knowledge/fab-clothing-pipeline.md)
+- [Stefan: AI-assisted наборы пропсов](knowledge/stefan-ai-props.md)
 - [Процесс производства](WORKFLOW.md)
 - [Статус](STATUS.md)
 - [Каталог](catalog.md)
