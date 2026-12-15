@@ -20,3 +20,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Outfit Creator — подгонка одежды и MHPKG](knowledge/outfit-creator-pipeline.md)
 
 - [Трехшаговая монетизация — каталог, клиенты, бренд](knowledge/three-step-monetization.md)
+
+- [MetaHuman — наручное устройство и hard-surface pipeline](knowledge/metahuman-wrist-device-pipeline.md)
