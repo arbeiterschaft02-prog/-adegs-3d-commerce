@@ -28,3 +28,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Imphenzia — долгосрочные продажи и минимальная поддержка](knowledge/imphenzia-low-maintenance-assets.md)
 
 - [Sture — первый пак и ноль продаж](knowledge/sture-first-pack-zero-sales.md)
+
+- [TurboSquid — концентрация дохода каталога](knowledge/turbosquid-catalog-concentration.md)
