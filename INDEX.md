@@ -22,3 +22,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Трехшаговая монетизация — каталог, клиенты, бренд](knowledge/three-step-monetization.md)
 
 - [MetaHuman — наручное устройство и hard-surface pipeline](knowledge/metahuman-wrist-device-pipeline.md)
+
+- [Рынок 2026 — конкуренция и насыщение](knowledge/market-2026-competition.md)
