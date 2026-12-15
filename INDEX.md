@@ -36,3 +36,5 @@ GitHub First: читать индекс и статус перед решени�
 - [JL Mussi — спрос и проблемы покупателей](knowledge/jl-mussi-market-first.md)
 
 - [Grant Abbitt — площадки и упаковка ассетов](knowledge/grant-abbitt-marketplaces-listings.md)
+
+- [Долгосрочные продажи и исследование карточек](knowledge/long-term-stock-listing-research.md)
