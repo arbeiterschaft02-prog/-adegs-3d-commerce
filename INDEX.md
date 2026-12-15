@@ -32,3 +32,5 @@ GitHub First: читать индекс и статус перед решени�
 - [TurboSquid — концентрация дохода каталога](knowledge/turbosquid-catalog-concentration.md)
 
 - [Allan McKay — творческий дополнительный бизнес](knowledge/allan-mckay-side-business.md)
+
+- [JL Mussi — спрос и проблемы покупателей](knowledge/jl-mussi-market-first.md)
