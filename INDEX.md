@@ -7,6 +7,7 @@
 - [Stefan: AI-assisted наборы пропсов](knowledge/stefan-ai-props.md)
 - [Gibson.k: нишевые 3D-модели](knowledge/gibson-k-niche-assets.md)
 - [Andrew Vish: долгосрочные продажи и переиспользование](knowledge/andrew-vish-lifetime-sales.md)
+- [Khatri3D: монетизация учебных моделей](knowledge/khatri3d-practice-assets.md)
 - [Процесс производства](WORKFLOW.md)
 - [Статус](STATUS.md)
 - [Каталог](catalog.md)
