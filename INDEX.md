@@ -24,3 +24,5 @@ GitHub First: читать индекс и статус перед решени�
 - [MetaHuman — наручное устройство и hard-surface pipeline](knowledge/metahuman-wrist-device-pipeline.md)
 
 - [Рынок 2026 — конкуренция и насыщение](knowledge/market-2026-competition.md)
+
+- [Imphenzia — долгосрочные продажи и минимальная поддержка](knowledge/imphenzia-low-maintenance-assets.md)
