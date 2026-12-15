@@ -38,3 +38,6 @@ GitHub First: читать индекс и статус перед решени�
 - [Grant Abbitt — площадки и упаковка ассетов](knowledge/grant-abbitt-marketplaces-listings.md)
 
 - [Долгосрочные продажи и исследование карточек](knowledge/long-term-stock-listing-research.md)
+
+## 2D Commerce / Anime Art
+- [Pluvias — 13 способов монетизации](knowledge/2d/pluvias-monetization.md)
