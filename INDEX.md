@@ -30,3 +30,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Sture — первый пак и ноль продаж](knowledge/sture-first-pack-zero-sales.md)
 
 - [TurboSquid — концентрация дохода каталога](knowledge/turbosquid-catalog-concentration.md)
+
+- [Allan McKay — творческий дополнительный бизнес](knowledge/allan-mckay-side-business.md)
