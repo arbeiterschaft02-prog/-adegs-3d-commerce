@@ -8,6 +8,7 @@
 - [Gibson.k: нишевые 3D-модели](knowledge/gibson-k-niche-assets.md)
 - [Andrew Vish: долгосрочные продажи и переиспользование](knowledge/andrew-vish-lifetime-sales.md)
 - [Khatri3D: монетизация учебных моделей](knowledge/khatri3d-practice-assets.md)
+- [MetaHuman: сравнение профи, новичка и ИИ](knowledge/metahuman-boot-human-vs-ai.md)
 - [Процесс производства](WORKFLOW.md)
 - [Статус](STATUS.md)
 - [Каталог](catalog.md)
