@@ -34,3 +34,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Allan McKay — творческий дополнительный бизнес](knowledge/allan-mckay-side-business.md)
 
 - [JL Mussi — спрос и проблемы покупателей](knowledge/jl-mussi-market-first.md)
+
+- [Grant Abbitt — площадки и упаковка ассетов](knowledge/grant-abbitt-marketplaces-listings.md)
