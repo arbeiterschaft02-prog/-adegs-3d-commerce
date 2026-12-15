@@ -3,6 +3,7 @@
 Цель: продажи тиражируемых 3D-ассетов без зависимости от заказчиков.
 
 - [Стратегия и кейсы](knowledge/andrew-wish.md)
+- [Fab: кейс и пайплайн одежды](knowledge/fab-clothing-pipeline.md)
 - [Процесс производства](WORKFLOW.md)
 - [Статус](STATUS.md)
 - [Каталог](catalog.md)
