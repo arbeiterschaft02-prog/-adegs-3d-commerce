@@ -26,3 +26,5 @@ GitHub First: читать индекс и статус перед решени�
 - [Рынок 2026 — конкуренция и насыщение](knowledge/market-2026-competition.md)
 
 - [Imphenzia — долгосрочные продажи и минимальная поддержка](knowledge/imphenzia-low-maintenance-assets.md)
+
+- [Sture — первый пак и ноль продаж](knowledge/sture-first-pack-zero-sales.md)
