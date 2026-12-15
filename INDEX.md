@@ -43,3 +43,5 @@ GitHub First: читать индекс и статус перед решени�
 
 ## 2D Commerce / Anime Art
 - [Pluvias — 13 способов монетизации](knowledge/2d/pluvias-monetization.md)
+
+- [Pikat — физический мерч и стикеры](knowledge/2d/pikat-physical-merch.md)
